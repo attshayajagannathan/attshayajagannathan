@@ -1,5 +1,9 @@
 # Hi, I'm Attshaya Jagannathan 👋
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Aspiring+Data+Scientist;Aspiring+Data+Analyst;AI+%26+ML+Enthusiast;Learning+AWS+Cloud" alt="Typing introduction" />
+</p>
+
 ### Aspiring Data Scientist | Aspiring Data Analyst | AI & ML Enthusiast
 
 ![Profile views](https://komarev.com/ghpvc/?username=attshayajagannathan&style=flat-square)
